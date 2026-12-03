@@ -1,17 +1,17 @@
 ---
-steward: null
+steward: rkolakowski
 areas:
   product:
-    owner: null
+    owner: rkolakowski
     backup: null
   domain:
-    owner: null
+    owner: rkolakowski
     backup: null
   research:
-    owner: null
+    owner: rkolakowski
     backup: null
   maintenance:
-    owner: null
+    owner: rkolakowski
     backup: null
 ---
 # Ownership
@@ -26,3 +26,5 @@ Assign a `steward` before adding knowledge or project pages. For each area in us
 | `maintenance` | Repository instructions and skills |
 
 The backup reviews when the owner authored the change or is unavailable. The steward resolves missing assignments. A page can name its own `owner`; the area's backup still applies. Adapt the areas to the actual team. Reviewer is a role on a specific PR, not a permanent repository-wide assignment; a change spanning several areas needs review coverage for those areas.
+
+Backup assignments and independent review for the initial setup are pending.

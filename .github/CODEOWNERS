@@ -15,3 +15,15 @@
 # /docs/                   @steward @backup
 # /scripts/                @steward @backup
 # /.github/                @steward @backup
+
+# Team setup ownership. Backup assignments are pending.
+/01-Team/                @rkolakowski
+/02-Knowledge/           @rkolakowski
+/03-Projects/            @rkolakowski
+/04-Sources/             @rkolakowski
+/05-Templates/           @rkolakowski
+/.agents/skills/         @rkolakowski
+/.claude/skills/         @rkolakowski
+/docs/                   @rkolakowski
+/scripts/                @rkolakowski
+/.github/                @rkolakowski
