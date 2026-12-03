@@ -7,6 +7,7 @@ Start with the [team profile](team.md). Add links to the team's actual recurring
 | Goals, scope and responsibilities | [Team profile](team.md) |
 | Definitions, decisions, practices and customer knowledge | [Knowledge index](../02-Knowledge/index.md) |
 | Briefs, hypotheses, experiments and outcomes | [Project index](../03-Projects/index.md) |
+| Handling research PDFs and reports | [Source guidance](../04-Sources/README.md) |
 | A document owner or reviewer | [Ownership](owners.md) |
 | Editing and maintenance rules | [Working agreements](../docs/working-agreements.md) and [maintenance](../docs/maintenance.md) |
 
