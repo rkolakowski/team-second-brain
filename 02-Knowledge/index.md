@@ -4,6 +4,8 @@ Link every knowledge page exactly once under the appropriate heading, with a sho
 
 ## Domain
 
+- [Cloud-native resilience patterns](domain/cloud-native-resilience-patterns.md) — Patterns and simulation evidence for reviewing fault tolerance in cloud-native components.
+
 ## Customers
 
 ## Decisions
